@@ -160,3 +160,25 @@ Transaction Completed
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+---
+
+## Team Members & Contributions
+
+This project was developed as a collaborative final-year major project by three students of the Information Science and Engineering department at Mangalore Institute of Technology & Engineering (MITE), Moodabidri.
+
+All three team members contributed equally to the project.
+
+### Contributors
+
+1. **Sowmya**
+2. **Sunidhi Jogalekar**
+3. **Srishti Shetty**
+
+### Project Information
+
+- **Project Title:** Data-Driven Real Estate Valuation and Market Intelligence System Using Predictive Analytics
+- **Project Type:** Final-Year Major Project
+- **Domain:** Machine Learning, Predictive Analytics and Full-Stack Development
+- **Institution:** Mangalore Institute of Technology & Engineering (MITE)
+
+This repository represents our collaborative academic work. All team members are acknowledged for their equal contributions to the project.
